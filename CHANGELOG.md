@@ -2,6 +2,11 @@
 
 Format mengikuti Keep a Changelog. Hanya mencatat perubahan yang benar-benar terjadi.
 
+## [2026-12-09] Struktur repository
+
+### Ditambahkan
+- `PRD.md`: PRD dalam berkas tersendiri (isi sama dengan bagian PRD di README).
+
 ## [2026-12-09] Dokumentasi Worksheet 12
 
 ### Ditambahkan
