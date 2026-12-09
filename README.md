@@ -8,8 +8,19 @@ Repository ini berisi PRD sebagai **satu-satunya** dokumentasi masukan untuk AI 
 BRImo-PRD-Only/
 ├── README.md      (PRD lengkap)
 ├── CHANGELOG.md
+├── WIREFRAME.md   (Worksheet 12: alur layar, blueprint wireframe, checklist)
+├── docs/          (screenshots/ 9 layar)
 └── src/           (source code aplikasi: index.html)
 ```
+
+## Worksheet 12 — Wireframe & Prototype
+
+| Item | Link |
+|---|---|
+| Dokumentasi wireframe | [WIREFRAME.md](WIREFRAME.md) |
+| Kode aplikasi Eksperimen A | [src/index.html](src/index.html) · demo: https://dwiferdi-292.github.io/BRImo-PRD-Only/ |
+| Pembanding Eksperimen B | https://github.com/dwiferdi-292/BRImo-UX-Redesign |
+| Prototype Worksheet 12 (asli) | https://candid-gecko-094b06.netlify.app |
 
 ## Status
 

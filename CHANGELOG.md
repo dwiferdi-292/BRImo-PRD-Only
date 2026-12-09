@@ -2,6 +2,12 @@
 
 Format mengikuti Keep a Changelog. Hanya mencatat perubahan yang benar-benar terjadi.
 
+## [2026-12-09] Dokumentasi Worksheet 12
+
+### Ditambahkan
+- `WIREFRAME.md`: alur 9 layar (mermaid), blueprint wireframe per layar, wireframe checklist, dan interaktivitas.
+- README: bagian Worksheet 12.
+
 ## [Belum dirilis]
 
 ### Ditambahkan
