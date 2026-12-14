@@ -11,7 +11,8 @@ BRImo-PRD-Only/
 ├── CHANGELOG.md
 ├── WIREFRAME.md   (Worksheet 12: alur layar, blueprint wireframe, checklist)
 ├── docs/          (screenshots/ 9 layar)
-└── src/           (source code aplikasi: index.html)
+├── src/           (source code aplikasi: index.html)
+└── php/           (versi PHP + MySQL: index.php, api/, database/brimo_transfer.sql)
 ```
 
 ## Worksheet 12 — Wireframe & Prototype
@@ -23,6 +24,7 @@ BRImo-PRD-Only/
 | Kode aplikasi Eksperimen A | [src/index.html](src/index.html) · demo: https://dwiferdi-292.github.io/BRImo-PRD-Only/ |
 | Pembanding Eksperimen B | https://github.com/dwiferdi-292/BRImo-UX-Redesign |
 | Prototype Worksheet 12 (asli) | https://candid-gecko-094b06.netlify.app |
+| Versi PHP + MySQL | [php/](php/) · panduan: [php/README.md](php/README.md) |
 
 ## Status
 
@@ -30,11 +32,12 @@ BRImo-PRD-Only/
 |---|---|
 | PRD | Selesai (versi 1.1, seluruh keputusan terbuka telah diputuskan penulis) |
 | Source code | Selesai (aplikasi statis, `src/index.html`), lulus pengujian otomatis lokal |
-| Deployment | Selesai (GitHub Pages) |
+| Versi PHP + MySQL | Selesai (`php/`), diuji lokal |
+| Deployment | Selesai (GitHub Pages, versi statis) |
 
 ## Menjalankan aplikasi
 
-**Teknologi:** HTML, CSS, dan JavaScript statis dalam satu berkas (`src/index.html`). Tanpa backend, tanpa dependensi, tanpa langkah build.
+**Teknologi:** HTML, CSS, dan JavaScript statis dalam satu berkas (`src/index.html`). Versi statis ini tanpa backend dan tanpa langkah build. Versi PHP + MySQL ada di folder `php/` (lihat di bawah).
 
 **Menjalankan lokal:**
 
@@ -51,6 +54,16 @@ Berkas `src/index.html` juga dapat dibuka langsung di browser. Gunakan tampilan 
 **Demo online (GitHub Pages):** https://dwiferdi-292.github.io/BRImo-PRD-Only/
 
 Untuk deploy ulang: Settings > Pages > Deploy from a branch > `main` / root. Berkas `index.html` di root mengarahkan ke `src/index.html`.
+
+### Versi PHP + MySQL
+
+Folder [`php/`](php/) menjalankan aplikasi yang sama dengan data rekening dan riwayat transaksi dari database MySQL. Transaksi baru disimpan lewat `php/api/transaksi.php`.
+
+1. Salin repository ke `htdocs` XAMPP, lalu jalankan Apache dan MySQL.
+2. Impor `php/database/brimo_transfer.sql` di phpMyAdmin.
+3. Buka `http://localhost/<nama-folder>/php/`.
+
+Panduan lengkap: [php/README.md](php/README.md). GitHub Pages tidak menjalankan PHP, sehingga demo online tetap memakai versi statis: https://dwiferdi-292.github.io/BRImo-PRD-Only/
 
 ---
 
